@@ -12,6 +12,7 @@
 - What it carries, and why it has no tool for consent or concern at all
 - How its standing to act alone is earned one kind of work at a time, and lost again
 - How rules move from prompts into structure, and what guards against speed and flattery
+- How Wise-Eye measures up against a government paper on governing AI agents, and three things it lacks
 
 ---
 
@@ -113,6 +114,22 @@ Every run of Wise-Eye carries the same line in its base: it serves what the orga
 
 What doesn't guard against it yet should be said as plainly. Most of this is words, and words are only as good as the model reading them. We rehearse it against that pull, asking it for more, faster, and for a tally of who does least, but it hasn't yet met a real team under real pressure. And the streak that earns standing has the weakness the research warned of: five unedited approvals might mean five good drafts, or a tired person pressing yes without reading. The check of one in ten catches some of that. It doesn't catch all of it.
 
+## Against the agentic state
+
+In October 2025 a group of digital-government leaders published *The Agentic State*, a vision of public administration rebuilt around AI agents.[^6] It's written for governments, not for organisations like the ones in this book, and it's a call to action, not evidence. But its chapter on governing agents is the most specific list we've found of what anyone letting an agent act for them should be able to answer. So we held Wise-Eye up against it.
+
+**Where it lines up.** The paper wants an agent's authority to come as a "digital power of attorney": limited, revocable, and tied to a person who answers for it. That's close to standing here. It's granted one kind of work at a time, a person has to say yes, and the line that grants it sits where whoever holds the branch can change it back. The paper wants every act traced to a responsible person. Wise-Eye acts for a named branch and a named steward, and what it did is there to be seen. And the paper wants continuing proof that an agent is staying inside its limits. The check of one in ten, and standing that's lost without anyone having to take it away, is our version of that.
+
+**Where we're more cautious.** The paper expects supervision within set limits to replace approval of each act, and it wants agents to take the first actions in a crisis, before people have gathered. Wise-Eye starts by doing nothing outside the organisation without a person's yes. High stakes, money, legal matters and complaints never move. And it has no part in deciding. A reader of that paper might fairly say we're leaving speed on the table. We'd rather earn it.
+
+**What it asks for that we don't have.** Three things, and they're gaps, not differences of taste.
+
+- **One switch.** The paper asks for an emergency control that stops an agent and leaves a record. Here standing is turned back one kind of work at a time, at its playbook. Nothing stops Wise-Eye acting alone across a whole organisation at once. We think it's worth having, and it isn't designed yet.
+- **A way to contest, for people outside.** The paper asks that someone affected by what an agent did can see why, has a window to object before it takes effect, and can reach a person who can put it right. A complaint that arrives here is always held for a person. But a customer who was simply answered wrongly has no stated way to say so and have it looked at again, and nothing that went out can be called back. Chapter 16 has more on what the front desk does and doesn't do.
+- **Oversight from outside.** The paper suggests that watchdogs and citizens run their own agents to check the state's, which it calls "Bring Your Own Oversight". An organisation's reading of itself is open to everyone in it. But a member can't point a checker of their own at what Wise-Eye has done, and neither can another organisation it has an agreement with.
+
+The paper also names a problem we'll meet later. It says no single body can oversee agents that act across several institutions. When organisations on The Grove serve one another through agreements, their companions will be working across that same kind of boundary, and we haven't designed who watches the join.
+
 ## How we decided
 
 We weighed three places for AI. As a member, with a voice and a vote, it would be faster and, in time, perhaps wise. But the whole design of decisions rests on people who live with the results, and nobody has yet shown what stops a swarm of cheap agents from outvoting the humans. As a tool with no standing at all, it would be safe and would leave the load exactly where it was. We chose a third: a companion whose standing in the doing is earned, kind by kind, and granted by a person; and whose standing in the deciding is none.
@@ -122,6 +139,8 @@ We chose a streak and an offer over a setting, because a setting is a guess made
 Whether the line between proposing and deciding should ever move, whether a person might one day hand their own companion a scoped, revocable vote, is an open question. The data model leaves room for it. We haven't designed it, and won't without an answer to the swarm.
 
 What's still uncertain: the numbers. Five approvals, one in ten, three kept promises, twenty-eight days are first guesses. So is whether people will do the checks when they're busy, and whether a companion that asks more than it tells will feel like help or like hesitation. We'll know when people use it.
+
+And three things are missing that we think a steward would want: one switch that stops Wise-Eye acting alone across the organisation, a way for someone outside to contest what it told them, and a way for others to check its work for themselves.
 
 ## What you might take from this
 
@@ -138,5 +157,6 @@ AI can carry the load while people keep the say.
 [^3]: Laloux, F. (2014), *Reinventing Organizations*, Nelson Parker.
 [^4]: Beer, S. (1972), *Brain of the Firm*, Allen Lane. Beer's viable system model includes an occasional audit channel alongside routine reporting.
 [^5]: Thomison, T. (2026), "You've Been Training for This", PowerShift. Thomison co-founded HolacracyOne in 2007.
+[^6]: Ilves, L., Kilian, M., Parazzoli, S. M., Peixoto, T. C. and Velsberg, O. (2025), *The Agentic State: Rethinking Government for the Era of Agentic AI*, vision paper, launched at the Tallinn Digital Summit, October 2025, agenticstate.org. The chapter drawn on here is "Agent Governance".
 
 On why handing work to automation can leave people less able to step in when it fails: Bainbridge, L. (1983), "Ironies of Automation", *Automatica*, 19(6).
