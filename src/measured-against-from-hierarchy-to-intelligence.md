@@ -109,9 +109,9 @@ We also decided what the picture must not hold. What Wise-Eye learns about a per
 
 **What we chose, and why.** People doing the sensing is in the living picture from the start (Chapter 5). Stewards hold seats, and nobody manages anybody. Work that crosses branches doesn't follow the tree: it's routed to whichever branch answers for it, and an ask from one branch becomes a piece of work on the other. We gave nobody the authority to pull resources across branches, because that's allocation from above, and whoever holds it becomes the person others wait for.
 
-**How we think it lines up.** Closely on the edge. We part on the owner with authority across teams. And the player-coach has no counterpart here: we haven't given anyone the job of developing the people around them.
+**How we think it lines up.** Closely on the edge. We part on the owner with authority across teams. And the player-coach isn't built in. That's deliberate. It isn't the operating system's place to assume an organisation needs one. An organisation that wants people whose work is developing others can grow a branch for it, with a purpose and a seat like any other.
 
-**Where we might be wrong.** On both. When something new needs many branches to move together, our answers are the shared reading, tensions that climb, and the Field where people sense together, and none of them has been tested against a real push of that kind. One named person with ninety days and the means to act may simply work better. And people do grow through someone more practised taking an interest in them. An organisation with no boss still needs that, and we've left it to chance.
+**Where we might be wrong.** On both. When something new needs many branches to move together, our answers are the shared reading, tensions that climb, and the Field where people sense together, and none of them has been tested against a real push of that kind. One named person with ninety days and the means to act may simply work better. And people do grow through someone more practised taking an interest in them. We've left that for each organisation to decide, and one that never thinks to create such a branch won't be prompted to.
 
 ## 6. Money as the most honest signal
 
@@ -145,7 +145,7 @@ An essay about how a company operates can't be faulted for not being about somet
 | An intelligence that acts first | A companion that earns each kind of work, and never decides | Built |
 | Failure to compose becomes the roadmap | Work with no home becomes structure, by proposal | Built; no count of what couldn't be finished |
 | An owner with authority across teams | Asks between branches; no one pulls resources across | Built; untested for a push across many branches |
-| Player-coaches | Nothing | A gap |
+| Player-coaches | Not assumed; an organisation can grow a branch for it | Each organisation's own choice |
 | Money as the honest signal | What people do counts as evidence; money buys no say inside | Built |
 
 ## Where we're least sure
@@ -153,7 +153,7 @@ An essay about how a company operates can't be faulted for not being about somet
 1. **Speed.** Whether consent on clocks can live beside companies whose intelligence acts in the moment.
 2. **The owner of a problem.** Whether cross-cutting work can be carried without someone who has the authority to pull it together.
 3. **How much the organisation knows about itself.** Whether what we keep out of the picture costs more than it protects.
-4. **Growing people.** Who does it, when nobody's job is to.
+4. **Growing people.** Whether leaving it to each organisation means it gets done.
 5. **Scale.** Block will learn from thousands of people and millions of customers. Everything here is design and rehearsal, and where their experience and our reasoning come to disagree, theirs should count for more until we have some of our own.
 
 ---
