@@ -20,7 +20,7 @@ Few people have spent as long as Thomas Thomison, Tom to most who know his work,
 
 Now he has moved again. He founded PowerShift Intelligence, took Holacracy's constitution and reworked it for organisations where AI agents fill roles beside people, and published all of it for anyone to use.[^1] And since February 2026 he has run his own company that way: one person as Orchestrator and two AI partners, which he calls Minds, who fill ten roles in three circles. He has been living for most of a year inside the kind of organisation the rest of us are still describing.
 
-In November 2026 he talked it through for an hour and three quarters with Dennis Wittrock and Tobias Klose on their podcast, *Islands of Resonance*.[^2] This page weighs what we've built against what he said there, and against his open letter to the self-management world, "You've Been Training for This".[^3]
+In November 2026 he talked it through for an hour and three quarters with Dennis Wittrock and Tobias Klose on their podcast, [*Islands of Resonance*](https://letscast.fm/sites/islands-of-resonance-f39f2119/episode/09-governed-intelligence-ai-and-humans-in-the-algorithmic-organization-tom-thomison).[^2] It's worth hearing in full. This page weighs what we've built against what he said there, and against his open letter to the self-management world, "You've Been Training for This".[^3]
 
 A reader from his world should arrive with doubts about us. That we've kept the heavy part, people in governance, which he counts among the things that stopped self-management spreading. That an AI companion with no standing wastes the best colleague in the room. That refusing a person at the centre with a hand on the switch is the position he held for years and then moved on from. That nobody needs an operating system when a set of rules and a place for agents to run would do. And that he is running a real company this way, while we aren't yet running anything.
 
@@ -172,7 +172,7 @@ For Tom Thomison and the people working alongside him to push on.
 ## Notes and further reading
 
 [^1]: PowerShift Stack, github.com/powershift-io/powershift-stack: the constitution, in versions for organisations that are mostly people, mixed, or one person with agents, and the documents that go with it.
-[^2]: "Governed Intelligence: AI and Humans in the Algorithmic Organization", *Islands of Resonance*, episode 9, 26 November 2026, with Tom Thomison, hosted by Dennis Wittrock and Tobias Klose. The words quoted on this page are from that conversation as we heard it.
+[^2]: "Governed Intelligence: AI and Humans in the Algorithmic Organization", *Islands of Resonance*, episode 9, 26 November 2026, with Tom Thomison, hosted by Dennis Wittrock and Tobias Klose: [listen to the episode](https://letscast.fm/sites/islands-of-resonance-f39f2119/episode/09-governed-intelligence-ai-and-humans-in-the-algorithmic-organization-tom-thomison). The words quoted on this page are from that conversation as we heard it.
 [^3]: Thomison, T. (2026), "You've Been Training for This", PowerShift, surface.powershift.io/youve-been-training-for-this.
 [^4]: See "Measured against the research on self-managing organisations" in this book, on who takes up authority and who is harmed.
 [^5]: Nixon, T. (2021), *Work with Source*, workwithsource.com.
