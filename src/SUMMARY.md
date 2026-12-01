@@ -66,6 +66,7 @@
 - [Measured against the Platform Cooperativism Consortium](measured-against-the-platform-cooperativism-consortium.md)
 - [Measured against the research on self-managing organisations](measured-against-the-research-on-self-managing-organisations.md)
 - [Measured against Tom Thomison's algorithmic organisation](measured-against-tom-thomisons-algorithmic-organisation.md)
+- [Measured against "From Hierarchy to Intelligence"](measured-against-from-hierarchy-to-intelligence.md)
 
 # Thinking in the open
 

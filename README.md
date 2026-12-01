@@ -61,6 +61,7 @@ It walks through the whole design, one piece at a time, from the society we hope
 - [Measured against the Platform Cooperativism Consortium](src/measured-against-the-platform-cooperativism-consortium.md)
 - [Measured against the research on self-managing organisations](src/measured-against-the-research-on-self-managing-organisations.md)
 - [Measured against Tom Thomison's algorithmic organisation](src/measured-against-tom-thomisons-algorithmic-organisation.md)
+- [Measured against "From Hierarchy to Intelligence"](src/measured-against-from-hierarchy-to-intelligence.md)
 - [The parts and what they do](src/appendix-the-parts-and-what-they-do.md)
 - [The shelf behind this book](src/appendix-the-shelf.md)
 

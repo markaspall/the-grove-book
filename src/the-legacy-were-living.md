@@ -56,7 +56,7 @@ Information now moves instantly, to anyone, anywhere. Most work in most organisa
 
 So the tree is now trying to solve a problem we mostly don't have, and in doing so it creates new ones. It slows decisions to the speed of the busiest person. It filters out the signals that matter most. It burns out the people at the top and switches off the people at the bottom. It made sense when it was the fastest way to move information. Today it's often the slowest.
 
-Even some of the people who run large companies have started to say this out loud. A recent essay from the founders of the payments company Block argued that the long line of experiments in running without hierarchy had never managed to replace hierarchy's real job, routing information, at scale, and that AI might.[^8] They're not alone. The question is no longer whether the tree is straining, but what takes over its job.
+Even some of the people who run large companies have started to say this out loud. A recent essay by Jack Dorsey, who leads the payments company Block, and the investor Roelof Botha argued that the long line of experiments in running without hierarchy had never managed to replace hierarchy's real job, routing information, at scale, and that AI might.[^8] They're not alone. The question is no longer whether the tree is straining, but what takes over its job.
 
 ## What we've tried since
 
@@ -119,7 +119,7 @@ The question isn't whether we can do without anyone being accountable. It's what
 [^5]: Fayol, H. (1916), *Administration industrielle et générale*; in English as *General and Industrial Management*.
 [^6]: Weber, M. (1922), *Wirtschaft und Gesellschaft*; in English as *Economy and Society*.
 [^7]: Drucker, P. F. (1959), *The Landmarks of Tomorrow*, Harper, where he introduced the term *knowledge worker*.
-[^8]: Dorsey, J. and Botha, R., "From Hierarchy to Intelligence", published by Block.
+[^8]: Dorsey, J. and Botha, R. (2026), "From Hierarchy to Intelligence", published by Block and by Sequoia Capital, 31 March 2026. This book weighs the operating system against it in [Measured against "From Hierarchy to Intelligence"](measured-against-from-hierarchy-to-intelligence.md).
 [^9]: Freeman, J., "The Tyranny of Structurelessness", written in 1970 and widely circulated from 1972.
 [^10]: Endenburg, G. (1998), *Sociocracy: The Organization of Decision-Making*, Eburon. For a practical modern guide: Rau, T. J. and Koch-Gonzalez, J. (2018), *Many Voices One Song*, Sociocracy For All.
 [^11]: Robertson, B. J. (2015), *Holacracy: The New Management System for a Rapidly Changing World*, Henry Holt.
